@@ -94,7 +94,8 @@ function zp_enl_objetivo() {
 		$nombre = trim( preg_replace( '/^.*? en (el |la )?/iu', '', wp_strip_all_tags( get_the_title( $id ) ) ) );
 		return [ [ 'Sucesiones en ' . $nombre, 'impuestos-del-proindiviso/impuesto-de-sucesiones-' . $m[1] ] ];
 	}
-	return array_merge( zp_enl_lista( ZP_ENL_MAPA[ $ruta ] ?? null ), zp_enl_lista( ZP_ENL_MAPA2[ $ruta ] ?? null ) );
+	$x = get_option( 'zp_enl_extra' ); // 11/11/2026: botones hacia páginas a un paso de la primera página (tools/wordpress/enlaces_extra.json)
+	return array_merge( zp_enl_lista( ZP_ENL_MAPA[ $ruta ] ?? null ), zp_enl_lista( ZP_ENL_MAPA2[ $ruta ] ?? null ), zp_enl_lista( is_array( $x ) ? ( $x[ $ruta ] ?? null ) : null ) );
 }
 function zp_enl_insertar( $content ) {
 	if ( is_admin() || strpos( $content, 'También te puede interesar' ) === false ) { return $content; }

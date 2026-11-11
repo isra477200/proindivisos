@@ -36,6 +36,14 @@ function zp_seo_ga_rows( $ga, $ini, $fin, $dims, $metric = 'eventCount', $limit 
 }
 function zp_seo_informe( $req ) {
 	$dias = max( 7, min( 90, (int) ( $req->get_param( 'dias' ) ?: 28 ) ) );
+	if ( $req->get_param( 'detalle' ) ) { // &detalle=1 → filas crudas consulta×página y página (para buscar las que están a un paso de la primera página)
+		$fin = gmdate( 'Y-m-d', strtotime( '-3 days' ) ); $ini = gmdate( 'Y-m-d', strtotime( "-3 days -" . ( $dias - 1 ) . " days" ) );
+		$sc = zp_seo_sitekit( 'sc' ); $pares = [];
+		$r = $sc->get_data( 'searchanalytics', [ 'startDate' => $ini, 'endDate' => $fin, 'dimensions' => [ 'query', 'page' ], 'limit' => 5000 ] );
+		if ( is_wp_error( $r ) ) { return [ 'error' => $r->get_error_message() ]; }
+		foreach ( (array) $r as $row ) { $row = json_decode( wp_json_encode( $row ), true ); $pares[] = [ $row['keys'][0], $row['keys'][1], (int) $row['clicks'], (int) $row['impressions'], round( $row['position'], 1 ) ]; }
+		return [ 'periodo' => [ 'ini' => $ini, 'fin' => $fin ], 'pares' => $pares, 'paginas' => zp_seo_sc_rows( $sc, $ini, $fin, 'page', 2000 ) ];
+	}
 	$cache = get_transient( 'zp_seo_informe_' . $dias );
 	if ( $cache && ! $req->get_param( 'fresco' ) ) { return $cache; }
 	$fin = gmdate( 'Y-m-d', strtotime( '-3 days' ) ); $ini = gmdate( 'Y-m-d', strtotime( "-3 days -" . ( $dias - 1 ) . " days" ) );
