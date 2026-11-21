@@ -36,8 +36,21 @@ function zp_seo_ga_rows( $ga, $ini, $fin, $dims, $metric = 'eventCount', $limit 
 }
 function zp_seo_informe( $req ) {
 	$dias = max( 7, min( 90, (int) ( $req->get_param( 'dias' ) ?: 28 ) ) );
-	if ( $req->get_param( 'detalle' ) ) { // &detalle=1 → filas crudas consulta×página y página (para buscar las que están a un paso de la primera página)
-		$fin = gmdate( 'Y-m-d', strtotime( '-3 days' ) ); $ini = gmdate( 'Y-m-d', strtotime( "-3 days -" . ( $dias - 1 ) . " days" ) );
+	if ( $req->get_param( 'inspeccionar' ) ) { // &inspeccionar=/ruta/|/ruta2/ (máx. 25) → estado de índice de cada URL con la API de inspección de URL (solo lectura; cuota 2.000/día)
+		$sc = zp_seo_sitekit( 'sc' ); $auth = new \Google\Site_Kit\Core\Authentication\Authentication( new \Google\Site_Kit\Context( GOOGLESITEKIT_PLUGIN_MAIN_FILE ), new \Google\Site_Kit\Core\Storage\Options( new \Google\Site_Kit\Context( GOOGLESITEKIT_PLUGIN_MAIN_FILE ) ), new \Google\Site_Kit\Core\Storage\User_Options( new \Google\Site_Kit\Context( GOOGLESITEKIT_PLUGIN_MAIN_FILE ), 1 ) );
+		$cl = $auth->get_oauth_client()->get_client(); $tok = $cl->getAccessToken();
+		if ( empty( $tok['access_token'] ) || $cl->isAccessTokenExpired() ) { $cl->fetchAccessTokenWithRefreshToken( $cl->getRefreshToken() ); $tok = $cl->getAccessToken(); }
+		$st = get_option( 'googlesitekit_search-console_settings' ); $prop = (string) ( is_array( $st ) ? ( $st['propertyID'] ?? '' ) : '' ); $out = [ 'propiedad' => $prop ];
+		foreach ( array_slice( array_filter( explode( '|', (string) $req->get_param( 'inspeccionar' ) ) ), 0, 25 ) as $p ) {
+			$r = wp_remote_post( 'https://searchconsole.googleapis.com/v1/urlInspection/index:inspect', [ 'timeout' => 25, 'headers' => [ 'Authorization' => 'Bearer ' . $tok['access_token'], 'Content-Type' => 'application/json' ], 'body' => wp_json_encode( [ 'inspectionUrl' => home_url( $p ), 'siteUrl' => $prop, 'languageCode' => 'es-ES' ] ) ] );
+			$d = is_wp_error( $r ) ? [ 'error' => $r->get_error_message() ] : json_decode( wp_remote_retrieve_body( $r ), true );
+			$x = $d['inspectionResult']['indexStatusResult'] ?? null;
+			$out['urls'][ $p ] = $x ? [ 'v' => $x['verdict'] ?? '', 'estado' => $x['coverageState'] ?? '', 'rastreo' => $x['lastCrawlTime'] ?? '', 'canon' => $x['googleCanonical'] ?? '', 'fetch' => $x['pageFetchState'] ?? '' ] : [ 'error' => $d['error']['message'] ?? ( $d['error'] ?? 'sin datos' ) ];
+		}
+		return $out;
+	}
+	if ( $req->get_param( 'detalle' ) ) { // &detalle=1 → filas crudas consulta×página y página (para buscar las que están a un paso de la primera página); &hasta=AAAA-MM-DD fija el último día
+		$fin = $req->get_param( 'hasta' ) ? gmdate( 'Y-m-d', strtotime( (string) $req->get_param( 'hasta' ) ) ) : gmdate( 'Y-m-d', strtotime( '-3 days' ) ); $ini = gmdate( 'Y-m-d', strtotime( $fin . " -" . ( $dias - 1 ) . " days" ) );
 		$sc = zp_seo_sitekit( 'sc' ); $pares = [];
 		$r = $sc->get_data( 'searchanalytics', [ 'startDate' => $ini, 'endDate' => $fin, 'dimensions' => [ 'query', 'page' ], 'limit' => 5000 ] );
 		if ( is_wp_error( $r ) ) { return [ 'error' => $r->get_error_message() ]; }
