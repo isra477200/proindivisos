@@ -1,0 +1,118 @@
+# Search Console — API de inspección de URL, 21/11/2026 (snippet 174 &inspeccionar=). 616 URL de los sitemaps: 500 indexadas, 116 no.
+# 83 «Google no reconoce esta URL», 29 «Descubierta: actualmente sin indexar», 4 «Rastreada: actualmente sin indexar». De las 58 del 31/10, 57 ya están indexadas.
+Descubierta: actualmente sin indexar	https://zonaproindiviso.com/blog/comprar-la-parte-de-mi-hermano/
+Descubierta: actualmente sin indexar	https://zonaproindiviso.com/blog/extincion-de-condominio-de-un-local-o-garaje/
+Descubierta: actualmente sin indexar	https://zonaproindiviso.com/blog/extincion-de-condominio-irpf-ganancia-patrimonial/
+Descubierta: actualmente sin indexar	https://zonaproindiviso.com/blog/herencia-prescrita-impuesto-de-sucesiones/
+Descubierta: actualmente sin indexar	https://zonaproindiviso.com/blog/renunciar-a-la-herencia-o-vender-mi-parte/
+Descubierta: actualmente sin indexar	https://zonaproindiviso.com/blog/tasacion-en-la-division-de-cosa-comun/
+Descubierta: actualmente sin indexar	https://zonaproindiviso.com/calculadora-compensacion-uso-exclusivo/
+Descubierta: actualmente sin indexar	https://zonaproindiviso.com/diccionario-del-proindiviso/actos-de-administracion/
+Descubierta: actualmente sin indexar	https://zonaproindiviso.com/diccionario-del-proindiviso/bienes-gananciales/
+Descubierta: actualmente sin indexar	https://zonaproindiviso.com/diccionario-del-proindiviso/causante/
+Descubierta: actualmente sin indexar	https://zonaproindiviso.com/diccionario-del-proindiviso/codigo-registral-unico/
+Descubierta: actualmente sin indexar	https://zonaproindiviso.com/diccionario-del-proindiviso/comodato/
+Descubierta: actualmente sin indexar	https://zonaproindiviso.com/diccionario-del-proindiviso/derecho-de-transmision/
+Descubierta: actualmente sin indexar	https://zonaproindiviso.com/diccionario-del-proindiviso/due-diligence-inmobiliaria/
+Descubierta: actualmente sin indexar	https://zonaproindiviso.com/diccionario-del-proindiviso/escritura-de-herencia/
+Descubierta: actualmente sin indexar	https://zonaproindiviso.com/diccionario-del-proindiviso/fideicomiso-de-residuo/
+Descubierta: actualmente sin indexar	https://zonaproindiviso.com/diccionario-del-proindiviso/sustitucion-vulgar/
+Descubierta: actualmente sin indexar	https://zonaproindiviso.com/diccionario-del-proindiviso/usufructo/
+Descubierta: actualmente sin indexar	https://zonaproindiviso.com/diccionario-del-proindiviso/valor-de-adquisicion/
+Descubierta: actualmente sin indexar	https://zonaproindiviso.com/impuestos-del-proindiviso/extincion-de-condominio-aragon/
+Descubierta: actualmente sin indexar	https://zonaproindiviso.com/modelos-documentos-proindiviso/modelo-requerimiento-division-cosa-comun/
+Descubierta: actualmente sin indexar	https://zonaproindiviso.com/vender-proindiviso/andalucia/cadiz/chiclana-de-la-frontera/
+Descubierta: actualmente sin indexar	https://zonaproindiviso.com/vender-proindiviso/aragon/huesca/monzon/
+Descubierta: actualmente sin indexar	https://zonaproindiviso.com/vender-proindiviso/canarias/las-palmas/san-bartolome-de-tirajana/
+Descubierta: actualmente sin indexar	https://zonaproindiviso.com/vender-proindiviso/castilla-y-leon/valladolid/
+Descubierta: actualmente sin indexar	https://zonaproindiviso.com/vender-proindiviso/comunidad-valenciana/alicante/torrevieja/
+Descubierta: actualmente sin indexar	https://zonaproindiviso.com/vender-proindiviso/navarra/pamplona/
+Descubierta: actualmente sin indexar	https://zonaproindiviso.com/vender-proindiviso/pais-vasco/bizkaia/leioa/
+Descubierta: actualmente sin indexar	https://zonaproindiviso.com/vender-proindiviso/pais-vasco/gipuzkoa/eibar/
+Google no reconoce esta URL	https://zonaproindiviso.com/blog/cambiar-la-cerradura-de-una-casa-heredada/
+Google no reconoce esta URL	https://zonaproindiviso.com/blog/compensacion-por-uso-exclusivo-de-la-vivienda-comun/
+Google no reconoce esta URL	https://zonaproindiviso.com/blog/costas-en-la-division-de-cosa-comun-quien-paga/
+Google no reconoce esta URL	https://zonaproindiviso.com/blog/derecho-a-usar-la-casa-en-proindiviso/
+Google no reconoce esta URL	https://zonaproindiviso.com/blog/division-de-cosa-comun-vivienda-habitual-de-un-copropietario/
+Google no reconoce esta URL	https://zonaproindiviso.com/blog/exceso-de-adjudicacion-en-la-extincion-de-condominio/
+Google no reconoce esta URL	https://zonaproindiviso.com/blog/gastos-de-notaria-al-vender-una-parte-de-un-piso/
+Google no reconoce esta URL	https://zonaproindiviso.com/blog/impugnar-testamento-vender-la-casa/
+Google no reconoce esta URL	https://zonaproindiviso.com/blog/irpf-al-vender-mi-parte-de-un-piso-heredado/
+Google no reconoce esta URL	https://zonaproindiviso.com/blog/itp-al-comprar-la-parte-de-un-piso/
+Google no reconoce esta URL	https://zonaproindiviso.com/blog/mediacion-familiar-herencia-entre-hermanos/
+Google no reconoce esta URL	https://zonaproindiviso.com/blog/plazo-para-aceptar-una-herencia/
+Google no reconoce esta URL	https://zonaproindiviso.com/blog/reclamar-la-legitima-a-mis-hermanos/
+Google no reconoce esta URL	https://zonaproindiviso.com/blog/vender-herencia-sin-escriturar/
+Google no reconoce esta URL	https://zonaproindiviso.com/blog/vender-parte-de-un-garaje-trastero-o-local-heredado/
+Google no reconoce esta URL	https://zonaproindiviso.com/blog/vender-una-parte-minoritaria-de-un-piso/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/actos-de-disposicion/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/agrupacion-de-fincas/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/anejo/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/avalista/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/bienes-privativos/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/cancelacion-de-hipoteca/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/capitulaciones-matrimoniales/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/cargas-registrales/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/cedula-de-habitabilidad/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/coheredero/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/comunidad-postganancial/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/derecho-de-acrecer/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/derecho-foral/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/derecho-hereditario/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/derecho-real/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/derrama/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/descuento-por-indivision/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/desheredacion/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/division-horizontal/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/heredero-universal/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/herencia-vacante/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/impuesto-sobre-el-patrimonio/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/inscripcion-registral/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/modelo-210/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/modelo-600/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/modelo-900d/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/oferta-vinculante/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/perito-judicial/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/procurador/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/retracto-arrendaticio/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/subrogacion-hipotecaria/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/terceria-de-dominio/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/testamento-abierto/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/tipo-de-subasta/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/valor-de-mercado/
+Google no reconoce esta URL	https://zonaproindiviso.com/diccionario-del-proindiviso/vecindad-civil/
+Google no reconoce esta URL	https://zonaproindiviso.com/modelos-documentos-proindiviso/modelo-acuerdo-entre-copropietarios/
+Google no reconoce esta URL	https://zonaproindiviso.com/normativa-proindivisos-por-comunidades/
+Google no reconoce esta URL	https://zonaproindiviso.com/vender-proindiviso/andalucia/cadiz/jerez-de-la-frontera/
+Google no reconoce esta URL	https://zonaproindiviso.com/vender-proindiviso/andalucia/malaga/velez-malaga/
+Google no reconoce esta URL	https://zonaproindiviso.com/vender-proindiviso/aragon/huesca/
+Google no reconoce esta URL	https://zonaproindiviso.com/vender-proindiviso/asturias/langreo/
+Google no reconoce esta URL	https://zonaproindiviso.com/vender-proindiviso/asturias/mieres/
+Google no reconoce esta URL	https://zonaproindiviso.com/vender-proindiviso/baleares/ibiza/
+Google no reconoce esta URL	https://zonaproindiviso.com/vender-proindiviso/baleares/palma/
+Google no reconoce esta URL	https://zonaproindiviso.com/vender-proindiviso/canarias/las-palmas/
+Google no reconoce esta URL	https://zonaproindiviso.com/vender-proindiviso/canarias/las-palmas/santa-lucia-de-tirajana/
+Google no reconoce esta URL	https://zonaproindiviso.com/vender-proindiviso/canarias/santa-cruz-de-tenerife/adeje/
+Google no reconoce esta URL	https://zonaproindiviso.com/vender-proindiviso/cantabria/castro-urdiales/
+Google no reconoce esta URL	https://zonaproindiviso.com/vender-proindiviso/cantabria/torrelavega/
+Google no reconoce esta URL	https://zonaproindiviso.com/vender-proindiviso/castilla-la-mancha/toledo/illescas/
+Google no reconoce esta URL	https://zonaproindiviso.com/vender-proindiviso/castilla-y-leon/soria/
+Google no reconoce esta URL	https://zonaproindiviso.com/vender-proindiviso/cataluna/barcelona/cerdanyola-del-valles/
+Google no reconoce esta URL	https://zonaproindiviso.com/vender-proindiviso/cataluna/barcelona/vilanova-i-la-geltru/
+Google no reconoce esta URL	https://zonaproindiviso.com/vender-proindiviso/cataluna/tarragona/
+Google no reconoce esta URL	https://zonaproindiviso.com/vender-proindiviso/comunidad-valenciana/valencia/mislata/
+Google no reconoce esta URL	https://zonaproindiviso.com/vender-proindiviso/galicia/a-coruna/ferrol/
+Google no reconoce esta URL	https://zonaproindiviso.com/vender-proindiviso/galicia/a-coruna/naron/
+Google no reconoce esta URL	https://zonaproindiviso.com/vender-proindiviso/galicia/a-coruna/oleiros/
+Google no reconoce esta URL	https://zonaproindiviso.com/vender-proindiviso/galicia/a-coruna/santiago-de-compostela/
+Google no reconoce esta URL	https://zonaproindiviso.com/vender-proindiviso/galicia/pontevedra/
+Google no reconoce esta URL	https://zonaproindiviso.com/vender-proindiviso/la-rioja/calahorra/
+Google no reconoce esta URL	https://zonaproindiviso.com/vender-proindiviso/madrid/majadahonda/
+Google no reconoce esta URL	https://zonaproindiviso.com/vender-proindiviso/madrid/rivas-vaciamadrid/
+Google no reconoce esta URL	https://zonaproindiviso.com/vender-proindiviso/madrid/valdemoro/
+Google no reconoce esta URL	https://zonaproindiviso.com/vender-proindiviso/pais-vasco/gipuzkoa/
+Google no reconoce esta URL	https://zonaproindiviso.com/vender-proindiviso/pais-vasco/gipuzkoa/donostia-san-sebastian/
+Rastreada: actualmente sin indexar	https://zonaproindiviso.com/blog/preguntas-antes-de-vender-tu-parte/
+Rastreada: actualmente sin indexar	https://zonaproindiviso.com/diccionario-del-proindiviso/registro-de-la-propiedad/
+Rastreada: actualmente sin indexar	https://zonaproindiviso.com/diccionario-del-proindiviso/vivienda-habitual-a-efectos-fiscales/
+Rastreada: actualmente sin indexar	https://zonaproindiviso.com/vender-proindiviso/cataluna/barcelona/sant-boi-de-llobregat/
