@@ -1,0 +1,564 @@
+{
+ "fecha": "2026-11-23",
+ "motivo": "CTR bajo en top-12 (Search Console 24/10-20/11)",
+ "paginas": [
+  {
+   "id": 728,
+   "url": "/blog/puedo-vender-la-casa-de-mi-madre-con-usufructo/",
+   "antes": {
+    "title": "Puedo vender la casa de mi madre si tiene el usufructo",
+    "desc": "Vender la casa de mi madre con usufructo: puedes vender tu nuda propiedad sin su permiso. Cuánto vale, cómo se calcula y cómo te la compramos tras revisar el expediente."
+   },
+   "ahora": {
+    "title": "Vender la casa de mi madre con usufructo: cómo y cuánto vale",
+    "desc": "Puedes vender la casa de tu madre con usufructo sin su firma: vendes tu nuda propiedad. Cuánto vale según su edad, cómo se calcula y ejemplo."
+   },
+   "sc_24oct_20nov": {
+    "clics": 1,
+    "impresiones": 284,
+    "ctr": 0.35,
+    "posicion": 6
+   }
+  },
+  {
+   "id": 5257,
+   "url": "/blog/fallece-un-copropietario-que-pasa-con-su-parte/",
+   "antes": {
+    "title": "Fallece un copropietario qué pasa con su parte y quién hereda",
+    "desc": "Fallece un copropietario: qué pasa con su parte, herencia yacente, viudo y herederos que no aparecen. Te compramos tu cuota sin esperar, oferta tras revisar el expediente."
+   },
+   "ahora": {
+    "title": "Fallece un copropietario qué pasa con su parte y qué hacer",
+    "desc": "Si fallece un copropietario, su parte pasa a la herencia: herencia yacente, viudo y herederos que no aparecen. Y cómo vender tu cuota sin esperar."
+   },
+   "sc_24oct_20nov": {
+    "clics": 2,
+    "impresiones": 269,
+    "ctr": 0.74,
+    "posicion": 6.9
+   }
+  },
+  {
+   "id": 4954,
+   "url": "/blog/casa-de-mis-padres-fallecidos-sin-cambiar-de-nombre/",
+   "antes": {
+    "title": "Casa de mis padres fallecidos sin cambiar de nombre: qué hacer",
+    "desc": "La casa de tus padres fallecidos sigue sin cambiar de nombre: herencia yacente, impuestos, prescripción y cómo regularizar. Compramos tu parte igualmente."
+   },
+   "ahora": {
+    "title": "Casa de mis padres fallecidos sin cambiar de nombre: riesgos",
+    "desc": "La casa de mis padres fallecidos sigue sin cambiar de nombre: herencia yacente, impuestos, prescripción y cómo regularizarla o vender tu parte."
+   },
+   "sc_24oct_20nov": {
+    "clics": 2,
+    "impresiones": 243,
+    "ctr": 0.82,
+    "posicion": 6.2
+   }
+  },
+  {
+   "id": 5362,
+   "url": "/diccionario-del-proindiviso/actio-communi-dividundo/",
+   "antes": {
+    "title": "Actio communi dividundo: qué es, quién la ejerce y plazos",
+    "desc": "La actio communi dividundo es la acción judicial para dividir un bien común. Quién puede pedirla, plazos y la alternativa: te compramos tu cuota tras revisar el expediente."
+   },
+   "ahora": {
+    "title": "Actio communi dividundo: qué es, plazos y cómo funciona",
+    "desc": "Actio communi dividundo: la acción judicial para dividir o vender un bien común. Quién puede ejercerla, plazos, cómo funciona y qué alternativa tienes."
+   },
+   "sc_24oct_20nov": {
+    "clics": 3,
+    "impresiones": 234,
+    "ctr": 1.28,
+    "posicion": 5.2
+   }
+  },
+  {
+   "id": 6619,
+   "url": "/impuestos-del-proindiviso/extincion-de-condominio-pais-vasco/",
+   "antes": {
+    "title": "Extinción de condominio en el País Vasco: impuestos 2026",
+    "desc": "Extinción de condominio en el País Vasco: AJD del 0,5 %, ITP y sucesiones en Álava, Bizkaia y Gipuzkoa en 2026. O vende tu cuota con pago al contado."
+   },
+   "ahora": {
+    "title": "Extinción de condominio en el País Vasco: impuestos 2026",
+    "desc": "Extinción de condominio en el País Vasco en 2026: AJD del 0,5 %, ITP y sucesiones con las normas forales de Álava, Bizkaia y Gipuzkoa."
+   },
+   "sc_24oct_20nov": {
+    "clics": 1,
+    "impresiones": 172,
+    "ctr": 0.58,
+    "posicion": 5.3
+   }
+  },
+  {
+   "id": 6550,
+   "url": "/impuestos-del-proindiviso/extincion-de-condominio-castilla-la-mancha/",
+   "antes": {
+    "title": "Extinción de condominio en Castilla-La Mancha: impuestos 2026",
+    "desc": "Extinción de condominio en Castilla-La Mancha: AJD del 1,5 %, ITP del 9 %, sucesiones y un ejemplo con cifras. O vende tu cuota: oferta tras revisar el expediente."
+   },
+   "ahora": {
+    "title": "Extinción de condominio en Castilla-La Mancha: AJD 1,5 %",
+    "desc": "Extinción de condominio en Castilla-La Mancha en 2026: AJD del 1,5 %, ITP del 9 %, sucesiones y un ejemplo con cifras para saber cuánto pagarás."
+   },
+   "sc_24oct_20nov": {
+    "clics": 4,
+    "impresiones": 171,
+    "ctr": 2.34,
+    "posicion": 4.7
+   }
+  },
+  {
+   "id": 554,
+   "url": "/blog/que-significa-proindiviso-en-una-escritura/",
+   "antes": {
+    "title": "Qué significa proindiviso en una escritura y mitad indivisa",
+    "desc": "Qué significa proindiviso en una escritura, qué es una mitad indivisa y cómo leer tu cuota en la nota simple. Compramos tu parte: precio tras revisar el expediente."
+   },
+   "ahora": {
+    "title": "Qué significa proindiviso en una escritura: mitad indivisa",
+    "desc": "Qué significa proindiviso en una escritura, qué es una «mitad indivisa» y cómo leer tu cuota en la nota simple, explicado de forma sencilla."
+   },
+   "sc_24oct_20nov": {
+    "clics": 0,
+    "impresiones": 161,
+    "ctr": 0,
+    "posicion": 7.4
+   }
+  },
+  {
+   "id": 6527,
+   "url": "/impuestos-del-proindiviso/extincion-de-condominio-andalucia/",
+   "antes": {
+    "title": "Extinción de condominio en Andalucía: impuestos 2026",
+    "desc": "Extinción de condominio en Andalucía: AJD del 1,2 %, ITP del 7 % y sucesiones en 2026, con ejemplo. Si prefieres vender tu cuota, te la compramos."
+   },
+   "ahora": {
+    "title": "Extinción de condominio en Andalucía: AJD 1,2 % y ejemplo",
+    "desc": "Extinción de condominio en Andalucía en 2026: AJD del 1,2 %, ITP del 7 %, sucesiones y un ejemplo con cifras para saber cuánto pagarás."
+   },
+   "sc_24oct_20nov": {
+    "clics": 3,
+    "impresiones": 152,
+    "ctr": 1.97,
+    "posicion": 8.1
+   }
+  },
+  {
+   "id": 6639,
+   "url": "/diccionario-del-proindiviso/pacto-de-retro/",
+   "antes": {
+    "title": "Pacto de retro: qué es, plazo y riesgos de la retroventa",
+    "desc": "El pacto de retro permite recomprar lo vendido en un plazo de hasta diez años. Cómo funciona, sus riesgos y la alternativa de vender tu parte sin recompra."
+   },
+   "ahora": {
+    "title": "Pacto de retro: qué es, cómo funciona y sus riesgos",
+    "desc": "Pacto de retro o compraventa con pacto de retro: vendes y te reservas recomprar en un plazo de hasta diez años. Cómo funciona, riesgos y alternativas."
+   },
+   "sc_24oct_20nov": {
+    "clics": 0,
+    "impresiones": 135,
+    "ctr": 0,
+    "posicion": 11.4
+   }
+  },
+  {
+   "id": 5369,
+   "url": "/diccionario-del-proindiviso/adjudicacion-de-un-inmueble/",
+   "antes": {
+    "title": "Adjudicación de un inmueble: qué es, cómo se hace y qué paga",
+    "desc": "Adjudicación de un inmueble: qué significa en una herencia, una extinción de condominio o una subasta, qué impuestos lleva y cómo te compramos tu parte."
+   },
+   "ahora": {
+    "title": "Adjudicación de un inmueble: qué significa y qué se paga",
+    "desc": "Qué es la adjudicación de un inmueble (una casa o un terreno) en una herencia, una extinción de condominio o una subasta, y qué impuestos tiene."
+   },
+   "sc_24oct_20nov": {
+    "clics": 2,
+    "impresiones": 120,
+    "ctr": 1.67,
+    "posicion": 7.8
+   }
+  },
+  {
+   "id": 608,
+   "url": "/blog/embargo-de-una-cuota-de-proindiviso/",
+   "antes": {
+    "title": "Embargo de un proindiviso: qué pasa con la cuota y el resto",
+    "desc": "Embargo de un proindiviso: si un copropietario tiene deudas solo se embarga su cuota, no la tuya. Nota simple, subasta y qué hacer. Compramos con embargo."
+   },
+   "ahora": {
+    "title": "Embargo de un proindiviso: ¿pueden embargar tu parte?",
+    "desc": "Embargo de un proindiviso: si un copropietario tiene deudas solo se embarga su cuota, no la tuya. Qué pasa en la subasta y cómo proteger tu parte."
+   },
+   "sc_24oct_20nov": {
+    "clics": 2,
+    "impresiones": 117,
+    "ctr": 1.71,
+    "posicion": 7.2
+   }
+  },
+  {
+   "id": 5228,
+   "url": "/blog/cuanto-tengo-que-pagar-a-mi-ex-por-la-casa/",
+   "antes": {
+    "title": "Cuánto tengo que pagar a mi ex por la casa: cuenta y ejemplos",
+    "desc": "Cuánto tengo que pagar a mi ex por la casa: valor menos hipoteca, ajustes por entrada, cuotas y mejoras, con tres ejemplos. O véndenos tu mitad tras revisar el expediente."
+   },
+   "ahora": {
+    "title": "Cuánto tengo que pagar a mi ex por la casa: cálculo fácil",
+    "desc": "Cuánto tengo que pagar a mi ex por la casa: la fórmula (valor menos hipoteca, por tu cuota), ajustes por entrada y cuotas, y 3 ejemplos con cifras."
+   },
+   "sc_24oct_20nov": {
+    "clics": 0,
+    "impresiones": 100,
+    "ctr": 0,
+    "posicion": 5
+   }
+  },
+  {
+   "id": 5348,
+   "url": "/blog/se-puede-hipotecar-una-parte-de-un-piso/",
+   "antes": {
+    "title": "Se puede hipotecar una parte de un piso: ley y alternativas",
+    "desc": "Se puede hipotecar una parte de un piso según el Código Civil, pero los bancos no lo hacen. Alternativas reales y venta de tu cuota tras revisar el expediente."
+   },
+   "ahora": {
+    "title": "Se puede hipotecar una parte de un piso: sí, pero hay trampa",
+    "desc": "¿Se puede hipotecar una parte de un piso? La ley lo permite, pero casi ningún banco lo hace. Por qué, qué alternativas tienes y cuándo compensa vender."
+   },
+   "sc_24oct_20nov": {
+    "clics": 1,
+    "impresiones": 96,
+    "ctr": 1.04,
+    "posicion": 6.1
+   }
+  },
+  {
+   "id": 602,
+   "url": "/blog/uno-quiere-vender-y-el-otro-no/",
+   "antes": {
+    "title": "Uno quiere vender la casa y el otro no: qué puedes hacer",
+    "desc": "Si uno quiere vender y el otro no, nadie puede obligar al otro, pero puedes vender tu parte sin su firma o pedir la división. Compramos tu parte tras revisar el expediente."
+   },
+   "ahora": {
+    "title": "Uno quiere vender y el otro no: tus opciones legales",
+    "desc": "Si uno quiere vender la casa y el otro no, nadie puede obligar al otro, pero puedes vender tu parte sin su firma o pedir la división. Qué conviene más."
+   },
+   "sc_24oct_20nov": {
+    "clics": 1,
+    "impresiones": 96,
+    "ctr": 1.04,
+    "posicion": 6.7
+   }
+  },
+  {
+   "id": 6564,
+   "url": "/impuestos-del-proindiviso/extincion-de-condominio-cataluna/",
+   "antes": {
+    "title": "Extinción de condominio en Cataluña: impuestos y gastos 2026",
+    "desc": "Extinción de condominio en Cataluña: AJD del 1,5 %, ITP del 10 %, sucesiones y Código Civil catalán, con ejemplo. Compramos tu cuota tras revisar el expediente."
+   },
+   "ahora": {
+    "title": "Extinción de condominio en Cataluña: impuestos y gastos 2026",
+    "desc": "Extinción de condominio en Cataluña 2026: AJD del 1,5 %, cuándo hay ITP del 10 %, qué dice el Código civil catalán y un ejemplo con cifras paso a paso."
+   },
+   "sc_24oct_20nov": {
+    "clics": 2,
+    "impresiones": 94,
+    "ctr": 2.13,
+    "posicion": 6.3
+   }
+  },
+  {
+   "id": 629,
+   "url": "/blog/vender-mi-parte-de-la-herencia-a-otro-heredero/",
+   "antes": {
+    "title": "Vender mi parte de la herencia a otro heredero: impuestos",
+    "desc": "Vender tu parte de la herencia a otro heredero: extinción o compraventa, impuestos de cada uno y qué hacer si no puede pagarte. Compramos tu parte."
+   },
+   "ahora": {
+    "title": "Vender mi parte de la herencia a otro heredero: impuestos",
+    "desc": "Vender tu parte de la herencia a otro heredero: extinción de condominio o compraventa, qué impuestos paga cada uno y qué hacer si no puede pagarte."
+   },
+   "sc_24oct_20nov": {
+    "clics": 1,
+    "impresiones": 79,
+    "ctr": 1.27,
+    "posicion": 6.5
+   }
+  },
+  {
+   "id": 6755,
+   "url": "/calculadora-nuda-propiedad/",
+   "antes": {
+    "title": "Calculadora de nuda propiedad y usufructo: tabla por edad",
+    "desc": "Calculadora de nuda propiedad gratis: valor del usufructo por edad, tabla y ejemplos con la regla legal. ¿Quieres vender tu parte? Precio tras revisar el expediente."
+   },
+   "ahora": {
+    "title": "Calculadora de nuda propiedad: tabla y fórmula por edad",
+    "desc": "Calculadora de nuda propiedad gratis: fórmula legal (89 menos la edad), tabla de cálculo por edad del usufructuario y ejemplos. Resultado al momento."
+   },
+   "sc_24oct_20nov": {
+    "clics": 0,
+    "impresiones": 79,
+    "ctr": 0,
+    "posicion": 12
+   }
+  },
+  {
+   "id": 6533,
+   "url": "/impuestos-del-proindiviso/extincion-de-condominio-asturias/",
+   "antes": {
+    "title": "Extinción de condominio en Asturias: impuestos 2026",
+    "desc": "Extinción de condominio en Asturias: AJD del 1,2 %, ITP del 8 % al 10 % y sucesiones en 2026, con ejemplo en Gijón. También compramos tu cuota."
+   },
+   "ahora": {
+    "title": "Extinción de condominio en Asturias: AJD 1,2 % y qué se paga",
+    "desc": "Extinción de condominio en Asturias en 2026: AJD del 1,2 %, ITP del 8 % al 10 %, sucesiones y un ejemplo con cifras en Gijón para saber cuánto pagarás."
+   },
+   "sc_24oct_20nov": {
+    "clics": 1,
+    "impresiones": 75,
+    "ctr": 1.33,
+    "posicion": 2.5
+   }
+  },
+  {
+   "id": 5186,
+   "url": "/blog/nietos-que-heredan-derecho-de-representacion/",
+   "antes": {
+    "title": "Herencia de los abuelos nietos derecho de representación",
+    "desc": "Herencia de los abuelos: cuándo los nietos heredan por derecho de representación, qué cuota reciben, qué pagan y cómo vender su parte sin acuerdo."
+   },
+   "ahora": {
+    "title": "Herencia de los abuelos nietos derecho de representación",
+    "desc": "Herencia de los abuelos: cuándo heredan los nietos por derecho de representación, qué parte les toca, qué impuestos pagan y cómo vender esa parte."
+   },
+   "sc_24oct_20nov": {
+    "clics": 0,
+    "impresiones": 58,
+    "ctr": 0,
+    "posicion": 8.4
+   }
+  },
+  {
+   "id": 719,
+   "url": "/blog/urge-vender-por-herencia/",
+   "antes": {
+    "title": "Urge vender por herencia: cobra tu parte en semanas",
+    "desc": "¿Te urge vender por herencia? Qué hacer esta semana, cuánto tarda cada vía y cómo compramos tu parte con oferta tras revisar el expediente y cobro en notaría en 2-4 semanas."
+   },
+   "ahora": {
+    "title": "Urge vender por herencia: cómo cobrar tu parte en semanas",
+    "desc": "¿Te urge vender por herencia? Qué hacer esta semana, cuánto tarda cada vía y cómo vender tu parte con pago en notaría en 2-4 semanas sin esperar a todos."
+   },
+   "sc_24oct_20nov": {
+    "clics": 0,
+    "impresiones": 56,
+    "ctr": 0,
+    "posicion": 6.4
+   }
+  },
+  {
+   "id": 599,
+   "url": "/blog/vender-tu-parte-de-la-casa-a-tu-pareja/",
+   "antes": {
+    "title": "Vender tu parte de la casa a tu pareja: pasos e impuestos",
+    "desc": "Cómo vender tu parte de la casa a tu pareja o expareja: extinción o compraventa, hipoteca e impuestos. Y si no puede comprarte, compramos tu parte."
+   },
+   "ahora": {
+    "title": "Vender tu parte de la casa a tu pareja: pasos e impuestos",
+    "desc": "Cómo vender tu parte de la casa a tu pareja o expareja: extinción de condominio o compraventa, qué pasa con la hipoteca y qué impuestos se pagan."
+   },
+   "sc_24oct_20nov": {
+    "clics": 0,
+    "impresiones": 56,
+    "ctr": 0,
+    "posicion": 6.6
+   }
+  },
+  {
+   "id": 1984,
+   "url": "/blog/escision-cesacion-liquidacion-de-condominio-que-significan/",
+   "antes": {
+    "title": "Escisión de condominio: qué es y cuál es el nombre correcto",
+    "desc": "Escisión de condominio, cesación, disolución, liquidación: qué significa cada nombre, cuál usa el notario y qué se firma. Sin acuerdo, compramos tu cuota."
+   },
+   "ahora": {
+    "title": "Escisión de condominio, cesación o extinción: diferencias",
+    "desc": "Escisión de condominio, cesación, disolución o extinción: qué significa cada nombre, cuál es el correcto en la escritura y qué se firma en la notaría."
+   },
+   "sc_24oct_20nov": {
+    "clics": 0,
+    "impresiones": 47,
+    "ctr": 0,
+    "posicion": 10.8
+   }
+  },
+  {
+   "id": 611,
+   "url": "/blog/donar-mi-parte-de-un-proindiviso/",
+   "antes": {
+    "title": "Donar mi parte de un proindiviso: impuestos y cuándo vender",
+    "desc": "¿Puedo donar mi parte de un proindiviso? Sí, pero paga Donaciones, IRPF y plusvalía. Comparamos donar y vender con números. Compramos tu parte."
+   },
+   "ahora": {
+    "title": "Donar mi parte de un proindiviso: impuestos vs vender",
+    "desc": "¿Puedo donar mi parte de un proindiviso? Sí: impuesto de donaciones, IRPF y plusvalía. Comparamos donar y vender tu parte con números reales."
+   },
+   "sc_24oct_20nov": {
+    "clics": 0,
+    "impresiones": 43,
+    "ctr": 0,
+    "posicion": 3.8
+   }
+  },
+  {
+   "id": 5480,
+   "url": "/blog/dividir-una-casa-en-dos-para-repartir-la-herencia/",
+   "antes": {
+    "title": "Dividir una casa en dos para repartir herencia: requisitos",
+    "desc": "Dividir una casa en dos para repartir herencia: requisitos, división horizontal, licencia y costes con ejemplo. Si no es viable, compramos tu parte."
+   },
+   "ahora": {
+    "title": "Dividir una casa en dos para repartir herencia: requisitos",
+    "desc": "Dividir una casa en dos para repartir herencia entre hermanos: requisitos, división horizontal, licencia y costes con ejemplo. Y qué hacer si no se puede."
+   },
+   "sc_24oct_20nov": {
+    "clics": 8,
+    "impresiones": 289,
+    "ctr": 2.77,
+    "posicion": 11
+   }
+  },
+  {
+   "id": 5207,
+   "url": "/blog/aceptar-la-herencia-y-vender-mi-parte-en-el-mismo-acto/",
+   "antes": {
+    "title": "Aceptar la herencia y vender en el mismo acto: cómo se hace",
+    "desc": "Aceptar la herencia y vender en el mismo acto es posible: dos escrituras, una cita y cobro al contado. Requisitos, impuestos y plazos. Precio tras revisar el expediente."
+   },
+   "ahora": {
+    "title": "Aceptar la herencia y vender en el mismo acto: cómo se hace",
+    "desc": "Aceptar la herencia y vender tu parte en el mismo acto: dos escrituras, una sola cita en la notaría y cobro al contado. Requisitos, impuestos y plazos."
+   },
+   "sc_24oct_20nov": {
+    "clics": 7,
+    "impresiones": 218,
+    "ctr": 3.21,
+    "posicion": 11.1
+   }
+  },
+  {
+   "id": 5429,
+   "url": "/diccionario-del-proindiviso/cuota-indivisa/",
+   "antes": {
+    "title": "Cuota indivisa: qué es, qué derechos da y cómo se vende",
+    "desc": "Una cuota indivisa es la parte ideal de cada dueño sobre un bien común. Qué te da, cuánto vale y cómo venderla sin permiso: te la compramos tras revisar el expediente."
+   },
+   "ahora": {
+    "title": "Cuota indivisa (mitad indivisa): qué es y qué significa",
+    "desc": "Qué es una cuota indivisa y qué significa «mitad indivisa» en una escritura: la parte ideal de cada dueño, qué derechos da y cómo se vende."
+   },
+   "sc_24oct_20nov": {
+    "clics": 1,
+    "impresiones": 101,
+    "ctr": 0.99,
+    "posicion": 18.9
+   }
+  },
+  {
+   "id": 1995,
+   "url": "/blog/cuanto-vale-la-nuda-propiedad-calculo/",
+   "antes": {
+    "title": "Cuánto vale la nuda propiedad: cálculo por edad y tabla",
+    "desc": "Cuánto vale la nuda propiedad: el usufructo vale 89 menos la edad y la nuda propiedad el resto. Tabla por edades, ejemplo con cifras y oferta tras revisar el expediente."
+   },
+   "ahora": {
+    "title": "Cuánto vale la nuda propiedad: cálculo por edad y tabla",
+    "desc": "Cuánto vale la nuda propiedad de tu casa: cálculo con el coeficiente por edad (89 menos la edad), tabla de descuento y ejemplo con cifras."
+   },
+   "sc_24oct_20nov": {
+    "clics": 1,
+    "impresiones": 96,
+    "ctr": 1.04,
+    "posicion": 17.9
+   }
+  },
+  {
+   "id": 5546,
+   "url": "/diccionario-del-proindiviso/indivision/",
+   "antes": {
+    "title": "Indivisión: qué es, el artículo 400 y cómo salir de ella",
+    "desc": "La indivisión es el estado de un bien con varios dueños sin repartir. Por qué nadie está obligado a permanecer en ella y cómo salir vendiendo tu cuota."
+   },
+   "ahora": {
+    "title": "Indivisión: qué es y por qué nadie está obligado a seguir",
+    "desc": "Qué es la indivisión: un bien con varios dueños sin repartir. Qué dice el artículo 400 del Código Civil y cómo salir de la indivisión vendiendo tu cuota."
+   },
+   "sc_24oct_20nov": {
+    "clics": 0,
+    "impresiones": 84,
+    "ctr": 0,
+    "posicion": 15.9
+   }
+  },
+  {
+   "id": 6399,
+   "url": "/diccionario-del-proindiviso/finca-rustica/",
+   "antes": {
+    "title": "Finca rústica: qué es, cómo se hereda y cómo vender tu parte",
+    "desc": "Una finca rústica es suelo agrícola o forestal. Cómo se heredan sus cuotas, unidad mínima de cultivo, retracto de colindantes y cómo vender tu parte."
+   },
+   "ahora": {
+    "title": "Finca rústica: qué es, qué significa y cómo se vende",
+    "desc": "Qué es una finca rústica: suelo agrícola, ganadero o forestal. Cómo se hereda, unidad mínima de cultivo, retracto de colindantes y cómo vender tu parte."
+   },
+   "sc_24oct_20nov": {
+    "clics": 0,
+    "impresiones": 165,
+    "ctr": 0,
+    "posicion": 66.1
+   }
+  },
+  {
+   "id": 5365,
+   "url": "/blog/liquidacion-de-gananciales-en-la-herencia/",
+   "antes": {
+    "title": "Liquidación de gananciales en la herencia: cómo se hace",
+    "desc": "Liquidación de gananciales en la herencia: la mitad es del viudo y solo la otra se hereda. Errores de cuota y qué puedes vender. Oferta tras revisar el expediente."
+   },
+   "ahora": {
+    "title": "Liquidación de gananciales en la herencia por fallecimiento",
+    "desc": "Liquidación de gananciales en la herencia por fallecimiento: la mitad es del viudo y solo la otra se hereda. Cómo se hace, errores de cuota y qué vender."
+   },
+   "sc_24oct_20nov": {
+    "clics": 0,
+    "impresiones": 77,
+    "ctr": 0,
+    "posicion": 58.1
+   }
+  },
+  {
+   "id": 5373,
+   "url": "/diccionario-del-proindiviso/afeccion-fiscal/",
+   "antes": {
+    "title": "Nota de afección fiscal: qué garantiza y cuándo se cancela",
+    "desc": "La nota de afección fiscal garantiza al Registro impuestos pendientes durante cinco años. Qué implica al vender tu cuota y cómo lo resolvemos al comprarla."
+   },
+   "ahora": {
+    "title": "Nota de afección fiscal: qué es y cuándo se cancela",
+    "desc": "Qué es la nota de afección fiscal de la nota simple: garantiza impuestos pendientes durante 5 años. Qué implica al vender y cómo se cancela."
+   },
+   "sc_24oct_20nov": {
+    "clics": 2,
+    "impresiones": 80,
+    "ctr": 2.5,
+    "posicion": 11.2
+   }
+  }
+ ]
+}
