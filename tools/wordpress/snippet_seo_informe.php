@@ -66,10 +66,19 @@ function zp_seo_informe( $req ) {
 	$err = [];
 	foreach ( [ 'consultas' => $qa, 'paginas' => $pa, 'paginas_anterior' => $p0 ] as $n => $x ) { if ( isset( $x['error'] ) ) { $err[] = $n . ': ' . $x['error']; } }
 	$tot = function ( $rows ) { $t = [ 'clics' => 0, 'impresiones' => 0 ]; foreach ( $rows as $k => $r ) { if ( $k === 'error' ) { continue; } $t['clics'] += $r['clics']; $t['impresiones'] += $r['impresiones']; } $t['ctr'] = $t['impresiones'] ? round( $t['clics'] / $t['impresiones'] * 100, 2 ) : 0; return $t; };
-	// oportunidades de title: impresiones altas, CTR bajo, posición ≤ 15
+	// consultas ordenadas por impresiones (Search Console las devuelve por clics y luego alfabéticamente)
+	if ( ! isset( $qa['error'] ) ) { uasort( $qa, function ( $a, $b ) { return $b['impresiones'] <=> $a['impresiones']; } ); }
+	// URL que más impresiones recibe para cada consulta (pares consulta×página)
+	$qp = []; $rp = $sc->get_data( 'searchanalytics', [ 'startDate' => $ini, 'endDate' => $fin, 'dimensions' => [ 'query', 'page' ], 'limit' => 5000 ] );
+	if ( ! is_wp_error( $rp ) ) { foreach ( (array) $rp as $row ) { $row = json_decode( wp_json_encode( $row ), true ); $q = $row['keys'][0]; if ( ! isset( $qp[ $q ] ) || $row['impressions'] > $qp[ $q ][1] ) { $qp[ $q ] = [ $row['keys'][1], (int) $row['impressions'] ]; } } }
+	foreach ( $qa as $q => &$r ) { if ( $q !== 'error' ) { $r['url'] = $qp[ $q ][0] ?? null; } } unset( $r );
+	// oportunidades de title: impresiones altas, CTR bajo, posición ≤ 15 (por consulta y por página)
 	$oport = [];
 	foreach ( $qa as $q => $r ) { if ( $q === 'error' ) { continue; } if ( $r['impresiones'] >= 30 && $r['ctr'] < 2 && $r['posicion'] <= 15 ) { $oport[ $q ] = $r; } }
 	uasort( $oport, function ( $a, $b ) { return $b['impresiones'] <=> $a['impresiones']; } );
+	$oport_pag = [];
+	foreach ( $pa as $u => $r ) { if ( $u === 'error' ) { continue; } if ( $r['impresiones'] >= 40 && $r['ctr'] < 2.5 && $r['posicion'] <= 12 ) { $oport_pag[ $u ] = $r; } }
+	uasort( $oport_pag, function ( $a, $b ) { return $b['impresiones'] <=> $a['impresiones']; } );
 	// páginas publicadas hace más de 90 días sin impresiones
 	$viejas = get_posts( [ 'post_type' => [ 'page', 'post' ], 'post_status' => 'publish', 'posts_per_page' => -1, 'date_query' => [ [ 'before' => '90 days ago' ] ], 'fields' => 'ids', 'post__not_in' => [ 59, 61, 63, 1359 ] ] );
 	$sin = [];
@@ -96,6 +105,8 @@ function zp_seo_informe( $req ) {
 		'totales' => [ 'actual' => $tot( $pa ), 'anterior' => $tot( $p0 ) ],
 		'top_consultas' => array_slice( $qa, 0, 25, true ),
 		'oportunidades_title' => array_slice( $oport, 0, 20, true ),
+		'oportunidades_pagina' => array_slice( $oport_pag, 0, 30, true ),
+		'calculadoras_nota' => 'Eventos calculadora_usada de GA4 (el seguimiento funciona; puede no contar visitas que rechazan cookies). Vacío = ningún uso registrado en el periodo.',
 		'paginas_sin_impresiones_90d' => [ 'n' => count( $sin ), 'de' => count( $viejas ), 'lista' => array_slice( $sin, 0, 40 ) ],
 		'suben' => $top, 'bajan' => $bottom,
 		'ga4' => [ 'leads_por_tipo_pagina' => $leads_tipo, 'leads_por_lugar' => array_slice( $leads_lugar, 0, 20, true ), 'calculadoras' => $uso_calc, 'sesiones_por_canal' => isset( $can['error'] ) ? $can : array_map( function ( $r ) { return [ $r['k'][0] => (int) $r['v'] ]; }, $can ) ],

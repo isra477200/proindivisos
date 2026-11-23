@@ -1,0 +1,210 @@
+[
+ {
+  "slug": "cuanto-vale-mi-proindiviso",
+  "kind": "post",
+  "category": "copropiedad",
+  "kicker": "Precio y valoración",
+  "h1": "Cuánto vale mi proindiviso: cómo calcular el precio real de tu parte",
+  "sub": "Tu proindiviso vale, sobre el papel, el valor de mercado del inmueble multiplicado por tu porcentaje. Pero si vendes solo tu cuota, el precio real baja: una empresa compradora suele pagar entre el 40 % y el 70 % de ese valor proporcional, según la ocupación, las cargas y el número de dueños. Aquí tienes la fórmula, tres ejemplos con cifras y cómo pedirnos precio por escrito.",
+  "checks": [
+   "Fórmula y ejemplos con cifras",
+   "Horquillas orientativas 2026",
+   "Te compramos tu parte"
+  ],
+  "card_title": "¿Quieres saber cuánto vale tu parte?",
+  "card_text": "Déjanos tu teléfono y te llamamos. Te damos una oferta por escrito tras revisar la documentación, sin compromiso.",
+  "sections": [
+   {
+    "overline": "La respuesta corta",
+    "h2": "Cuánto vale mi proindiviso: valor proporcional y precio de venta",
+    "type": "text",
+    "intro": [
+     "Para saber cuánto vale tu proindiviso hay que separar dos cifras. La primera es el <strong>valor proporcional</strong>: el valor de mercado del inmueble entero por tu cuota. Si el piso vale 200.000 € y tienes el 50 %, tu parte vale 100.000 € sobre el papel. Es la cifra que cobrarías si todos los dueños vendieran juntos el piso a un comprador normal.",
+     "La segunda es el <strong>precio de venta de tu cuota sola</strong>. Un particular casi nunca compra la mitad de una casa, porque no puede usarla ni hipotecarla con facilidad. Por eso quien compra cuotas sueltas es una empresa especializada o un inversor, y paga menos: asume el desacuerdo con los demás dueños, el tiempo y el coste de llegar a una salida. De forma orientativa, entre el 40 % y el 70 % del valor proporcional.",
+     "Las dos cifras son correctas. La que te sirve depende de la salida que elijas y de cuánto tiempo puedes esperar."
+    ]
+   },
+   {
+    "overline": "Paso a paso",
+    "h2": "Cómo calcular el precio de tu proindiviso en cuatro pasos",
+    "type": "steps",
+    "items": [
+     {
+      "t": "Comprueba tu porcentaje exacto",
+      "p": "Mira la escritura o pide una nota simple en el Registro de la Propiedad. Ahí aparece tu cuota: «una mitad indivisa», «un tercio», «el 16,66 %». En las herencias sin aceptar todavía no hay cuota inscrita: tienes un derecho sobre el conjunto de la herencia."
+     },
+     {
+      "t": "Estima el valor de mercado del inmueble",
+      "p": "Consulta el valor de referencia del Catastro, compara con pisos parecidos de la zona en los portales inmobiliarios o pide una tasación. Usa la cifra más prudente: los anuncios suelen estar por encima del precio al que se vende."
+     },
+     {
+      "t": "Multiplica por tu cuota",
+      "p": "Valor de mercado por tu porcentaje. Ese es tu valor proporcional, el techo de lo que puedes cobrar si se vende el inmueble entero con acuerdo de todos."
+     },
+     {
+      "t": "Aplica el descuento de vender sola tu parte",
+      "p": "Si vas a vender solo tu cuota, ajusta según la situación: libre y sin conflicto, en la parte alta de la horquilla; ocupada por otro copropietario, con cargas o con muchos dueños, en la parte baja. Nuestra <a href=\"/cuanto-vale-mi-parte-de-un-piso/\">calculadora de cuánto vale tu parte</a> hace esta cuenta por ti."
+     }
+    ]
+   },
+   {
+    "overline": "Horquillas",
+    "h2": "Qué sube y qué baja el precio de un proindiviso",
+    "type": "table",
+    "intro": [
+     "El porcentaje que te paguen por tu proindiviso depende sobre todo de lo fácil que sea, para quien compra, llegar a tener el inmueble entero o venderlo. Estas son las situaciones más habituales y su efecto orientativo:"
+    ],
+    "items": [
+     [
+      "Situación del inmueble",
+      "Efecto orientativo sobre el precio de tu cuota"
+     ],
+     [
+      "Vacío, sin deudas y con pocos copropietarios",
+      "Parte alta: en torno al 60-70 % del valor proporcional. Es la cuota más fácil de resolver."
+     ],
+     [
+      "Uno de los copropietarios vive en él",
+      "Baja: el comprador tendrá que negociar con quien lo ocupa o pedir la división. Suele quedar en la zona media o baja."
+     ],
+     [
+      "Con hipoteca o embargo",
+      "Baja según el importe pendiente. La deuda pesa sobre todo el inmueble, así que se descuenta antes de calcular tu parte."
+     ],
+     [
+      "Herencia sin aceptar o sin escriturar",
+      "Baja algo por el trámite previo, aunque se puede aceptar y vender en el mismo acto ante notario."
+     ],
+     [
+      "Muchos dueños o cuotas muy pequeñas",
+      "Parte baja: cuantos más copropietarios, más difícil es un acuerdo."
+     ],
+     [
+      "Inquilino con contrato o vivienda ocupada",
+      "Parte baja: el comprador asume el contrato o el desalojo."
+     ],
+     [
+      "Finca rústica o terreno",
+      "Muy variable: depende de la superficie, el uso y si hay comprador natural, como un vecino colindante."
+     ]
+    ],
+    "outro": [
+     "Son horquillas orientativas para 2026. Cada caso se valora con su documentación: dos pisos iguales en la misma calle pueden recibir precios distintos por la situación de sus dueños."
+    ]
+   },
+   {
+    "overline": "Ejemplos",
+    "h2": "Tres ejemplos de cuánto vale un proindiviso",
+    "type": "cards",
+    "items": [
+     {
+      "t": "Piso en Valencia, mitad indivisa tras un divorcio",
+      "p": "Valor de mercado: 200.000 €. Hipoteca pendiente: 60.000 €. Neto: 140.000 €. Tu 50 % vale 70.000 € de valor proporcional. Vacío y sin más conflicto que el desacuerdo sobre el precio: una oferta orientativa por la cuota sola podría estar entre 42.000 € y 49.000 €. La hipoteca se resuelve en la misma firma."
+     },
+     {
+      "t": "Casa heredada por tres hermanos, uno vive en ella",
+      "p": "Valor de mercado: 150.000 €. Tu tercio vale 50.000 € de valor proporcional. Como un hermano la ocupa y no quiere vender, el precio por tu cuota bajaría a la zona media o baja, por ejemplo entre 22.500 € y 30.000 €. A cambio, cobras en semanas y sin pleitear con tu familia."
+     },
+     {
+      "t": "Finca rústica con seis herederos",
+      "p": "Valor estimado: 60.000 €. Tu sexta parte vale 10.000 € sobre el papel. Con seis dueños, sin uso claro y con colindantes con derecho de retracto en algunos casos, la oferta por la cuota sola tiende a la parte baja de la horquilla. Antes de vender, pregunta a los vecinos colindantes: a veces pagan más."
+     }
+    ],
+    "outro": [
+     "Las cifras son ilustrativas. Para el precio exacto de tu caso necesitamos la nota simple y saber quién usa el inmueble."
+    ]
+   },
+   {
+    "overline": "Comparativa",
+    "h2": "¿Vender tu cuota sola o esperar a vender el inmueble entero?",
+    "type": "list",
+    "intro": [
+     "Vender tu cuota a una empresa no es la única salida. Compara cuánto cobrarías y cuánto tardarías en cada vía:"
+    ],
+    "items": [
+     "<strong>Venta del inmueble entero con acuerdo.</strong> Cobras casi el 100 % del valor proporcional, menos gastos de venta. Exige que todos firmen y puede tardar meses.",
+     "<strong>Extinción de condominio.</strong> Otro copropietario se queda todo y te paga tu parte, normalmente al valor que pactéis. Tributa por AJD según la comunidad autónoma.",
+     "<strong>División judicial de la cosa común.</strong> Si no hay acuerdo, el juez puede ordenar la venta en subasta (artículos 400 y 404 del Código Civil). Suele tardar uno o varios años y la subasta a menudo se adjudica por debajo del valor de mercado.",
+     "<strong>Venta de tu cuota a una empresa.</strong> Cobras menos que el valor proporcional, pero al contado en notaría, en 2-4 semanas y sin depender de los demás. Ellos tienen derecho de retracto: pueden quedarse tu cuota al mismo precio en nueve días (artículo 1522 del Código Civil)."
+    ],
+    "outro": [
+     "Si los demás dueños están dispuestos a vender, esperar suele compensar. Si no lo están, compara la oferta por tu cuota con lo que te costaría un procedimiento judicial en tiempo, abogados y precio de subasta."
+    ]
+   },
+   {
+    "overline": "Impuestos",
+    "h2": "Qué impuestos pagas al vender tu proindiviso",
+    "type": "text",
+    "intro": [
+     "Al vender tu parte pagas IRPF por la ganancia patrimonial: la diferencia entre lo que cobras y lo que te costó, o el valor declarado en la herencia. Tributa en la escala del ahorro, del 19 % al 30 % según el importe. Si heredaste el inmueble, también puede tocar la plusvalía municipal, que depende del ayuntamiento.",
+     "Quien compra paga el Impuesto de Transmisiones Patrimoniales de tu comunidad autónoma, o AJD si es una extinción de condominio entre copropietarios. Puedes hacer una estimación con nuestra <a href=\"/calculadora-impuestos-vender-tu-parte/\">calculadora de impuestos al vender tu parte</a>."
+    ]
+   },
+   {
+    "type": "callout",
+    "items": {
+     "t": "Te decimos cuánto vale tu proindiviso, por escrito",
+     "p": "Compramos cuotas de pisos, casas, locales, garajes y terrenos en toda España con fondos propios. Revisamos la nota simple y tu situación y te damos una oferta por escrito, sin compromiso y sin que los demás tengan que estar de acuerdo. Pago al contado en notaría.",
+     "cta": "Pedir precio de mi parte"
+    }
+   }
+  ],
+  "faqs": [
+   [
+    "¿Cuánto vale mi proindiviso si lo vendo solo?",
+    "Sobre el papel, el valor de mercado del inmueble por tu porcentaje. Si vendes solo tu cuota, el precio real suele estar entre el 40 % y el 70 % de ese valor proporcional, según la ocupación, las cargas y el número de dueños. Son cifras orientativas: cada caso se valora con su documentación."
+   ],
+   [
+    "¿Cómo se calcula el precio de un proindiviso?",
+    "Primero se estima el valor de mercado del inmueble entero, se resta la hipoteca u otras deudas y se multiplica por tu cuota. Después se aplica un descuento por vender la cuota sola, que depende de lo difícil que sea llegar a un acuerdo con los demás copropietarios."
+   ],
+   [
+    "¿Por qué pagan menos del valor de mi parte?",
+    "Porque quien compra una cuota no puede usar ni vender el inmueble entero hasta resolver la copropiedad. Asume el tiempo, los gastos y el riesgo de negociar con los demás dueños o de pedir la división judicial."
+   ],
+   [
+    "¿Puedo vender mi proindiviso sin permiso de los demás?",
+    "Sí. El artículo 399 del Código Civil te permite vender tu cuota sin su consentimiento. Los demás copropietarios tienen derecho de retracto: pueden quedársela al mismo precio en los nueve días siguientes a conocer la venta."
+   ],
+   [
+    "¿Sirve el valor catastral para saber cuánto vale mi parte?",
+    "Como referencia de partida, sí, sobre todo el valor de referencia del Catastro. Pero el valor catastral suele estar por debajo del de mercado. Para una cifra más fiable, compara con ventas recientes en la zona o pide una tasación."
+   ],
+   [
+    "¿Cuánto tardan en pagarme si vendo mi cuota?",
+    "Si la documentación está en orden, la firma en notaría suele llegar en 2-4 semanas desde que aceptas la oferta, y se paga al contado en ese momento. Si la herencia no está aceptada, se puede aceptar y vender en el mismo acto."
+   ]
+  ],
+  "faq_title": "Preguntas sobre cuánto vale un proindiviso",
+  "related": [
+   [
+    "Cuánto pagan por un proindiviso",
+    "/cuanto-pagan-por-un-proindiviso/"
+   ],
+   [
+    "Calculadora: cuánto vale mi parte de un piso",
+    "/cuanto-vale-mi-parte-de-un-piso/"
+   ],
+   [
+    "Cómo se calcula la cuota de un proindiviso",
+    "/blog/como-se-calcula-la-cuota-de-un-proindiviso/"
+   ],
+   [
+    "Vender un proindiviso sin avisar",
+    "/vender-proindiviso-sin-avisar/"
+   ],
+   [
+    "División de la cosa común",
+    "/division-de-cosa-comun/"
+   ]
+  ],
+  "cta_title": "Cuánto vale mi proindiviso: pide tu oferta por escrito",
+  "cta_text": "Cuéntanos qué inmueble es, qué porcentaje tienes y quién lo usa. Revisamos la documentación y te damos una oferta por escrito, sin compromiso. Si aceptas, firmamos en notaría y cobras al contado.",
+  "yoast_title": "Cuánto vale mi proindiviso: cómo calcular el precio",
+  "meta_desc": "Cuánto vale mi proindiviso: fórmula del valor de tu cuota, cuánto se paga de verdad (40-70 %) y tres ejemplos con cifras. Te damos precio por escrito.",
+  "focus_kw": "cuánto vale mi proindiviso",
+  "title_corto": "Cuánto vale mi proindiviso",
+  "image_id": 1417,
+  "imagen_alt": "Cuánto vale mi proindiviso"
+ }
+]
