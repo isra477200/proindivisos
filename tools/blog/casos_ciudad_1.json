@@ -1,0 +1,82 @@
+[
+ {
+  "slug": "piso-heredado-en-granada-vender-tu-parte",
+  "kind": "post",
+  "category": "herencias",
+  "ciudad": "Granada",
+  "ciudad_url": "/vender-proindiviso/andalucia/granada/",
+  "precio_m2": {"valor": 2376, "fuente": "Tinsa IMIE, 3.er trimestre de 2026", "url": "https://www.tinsa.es/precio-vivienda/andalucia/granada/granada/", "interanual": "+9,86 %"},
+  "kicker": "Ejemplo en Granada",
+  "h1": "Un piso heredado en Granada entre cuatro hermanos: así se vende tu parte",
+  "sub": "Puedes vender tu parte de un piso heredado en Granada aunque tus hermanos no quieran vender. Te lo contamos con un ejemplo: cuatro hermanos, un piso en el Zaidín y cifras reales del mercado granadino. Y si quieres salir ya, compramos tu parte.",
+  "checks": ["Ejemplo con precios de Granada", "Compramos aunque no vendan todos", "Notaría a nuestro cargo"],
+  "card_title": "¿Tienes parte de un piso heredado en Granada?",
+  "card_text": "Déjanos tu teléfono. Revisamos la documentación y te damos una oferta por escrito por tu parte, sin compromiso.",
+  "sections": [
+   {"overline": "El caso", "h2": "El ejemplo: cuatro hermanos y un piso heredado en el Zaidín",
+    "intro": [
+     "<strong>Este caso es un ejemplo.</strong> Los nombres son inventados. Las cifras salen del mercado real de Granada y de las normas de Andalucía. Lo usamos para que veas cómo se resuelve una situación que vemos a menudo.",
+     "Carmen muere y deja a sus cuatro hijos un piso de 90 m² en el Zaidín. Es de los años setenta, con tres dormitorios y ascensor. Cada hermano hereda un 25 %. Lucía vive en el piso desde hace años y cuidó de su madre. Pablo trabaja en Madrid y Elena en Barcelona. Antonio, el mayor, vive en Armilla y necesita el dinero para la entrada de su casa.",
+     "Lucía no quiere vender, porque es su casa. Pablo y Elena quieren vender el piso entero y repartir. Antonio solo quiere cobrar su parte sin pelearse con nadie. Pasan dos años, el piso sigue a nombre de la madre y cada reunión familiar acaba igual.",
+     "Es el bloqueo típico de un piso heredado en Granada. Nadie puede obligar a los demás a vender de golpe, pero cada uno sí puede vender lo suyo. Antonio no necesita la firma de sus hermanos para vender su 25 %."
+    ]},
+   {"overline": "Las cuentas", "h2": "Cuánto vale la parte de Antonio con los precios de Granada",
+    "intro": ["Para valorar este piso heredado en Granada usamos el precio medio de la capital: 2.376 €/m² según Tinsa en el tercer trimestre de 2026. Es un 9,86 % más que un año antes. Cada barrio tiene su precio, así que en tu caso la cifra puede cambiar."],
+    "type": "table",
+    "items": [["Concepto", "Cifra del ejemplo"],
+              ["Valor de mercado del piso: 90 m² × 2.376 €/m²", "213.840 €"],
+              ["Parte de Antonio, el 25 %: su valor proporcional", "53.460 €"],
+              ["Lo que se paga por una cuota suelta: del 40 % al 70 % de ese valor", "De 21.384 € a 37.422 €"],
+              ["Con una hermana viviendo en el piso, la oferta va a la parte baja", "Entre 21.400 € y 29.400 €, aproximadamente"],
+              ["Notaría, gestoría e ITP del 7 % de la compra", "Los paga el comprador, no Antonio"]],
+    "outro": ["¿Por qué menos que el 25 % del piso? Porque quien compra una cuota no puede usar el piso ni venderlo entero mañana. Entra en un proindiviso con tres hermanos, uno de ellos dentro de la vivienda. Para recuperar el dinero tendrá que negociar o ir a juicio. Ese tiempo y ese riesgo son el descuento. Si el piso estuviera vacío, la oferta subiría.",
+              "Si quieres hacer la cuenta con tus cifras, usa la <a href=\"/cuanto-vale-mi-parte-de-un-piso/\">calculadora de cuánto vale tu parte de un piso</a>."]},
+   {"overline": "Paso a paso", "h2": "Cómo vendería Antonio su parte del piso heredado en Granada", "type": "steps",
+    "items": [
+     {"t": "Aceptar la herencia", "p": "Antes de vender su parte del piso heredado en Granada, hay que aceptar la herencia ante notario. En Andalucía, hijos, cónyuge y padres reducen 1.000.000 € y bonifican el 99 % del <a href=\"/impuestos-del-proindiviso/impuesto-de-sucesiones-andalucia/\">impuesto de sucesiones</a>. Por eso, en un caso así casi nunca hay nada que pagar. Lo que sí se paga es la plusvalía municipal al Ayuntamiento de Granada. El plazo es de seis meses, prorrogables hasta un año."},
+     {"t": "Pedir la nota simple", "p": "La nota simple del Registro de la Propiedad de Granada dice a nombre de quién está el piso. También dice si tiene cargas. Si la herencia todavía no está inscrita, también se puede vender: lo que se vende entonces son los derechos hereditarios."},
+     {"t": "Pedir una oferta por escrito", "p": "Con la dirección, la nota simple y su porcentaje, Antonio pide precio. Una empresa que compra proindivisos revisa la documentación y da una oferta por escrito. No hace falta visitar el piso ni que Lucía abra la puerta."},
+     {"t": "Avisar a los hermanos", "p": "Si la herencia sigue sin repartir, los hermanos tienen un mes para quedarse la parte al mismo precio. Es el retracto de coherederos del artículo 1067 del Código Civil. Si ya están inscritos como copropietarios, el plazo es de nueve días, por el retracto de comuneros de los artículos 1522 y 1524. Es una oportunidad para que Lucía compre."},
+     {"t": "Firmar en notaría y cobrar", "p": "Si nadie ejerce el retracto, Antonio firma la venta en la notaría y cobra en el acto. Lucía sigue viviendo en el piso; lo único que cambia es quién es el dueño de ese 25 %."}
+    ]},
+   {"overline": "Las alternativas", "h2": "Qué otras salidas tenía Antonio antes de vender su parte", "type": "cards",
+    "intro": ["Vender la cuota no es la única opción. Antes de decidir, conviene comparar las cuatro salidas que tiene un piso heredado en Granada y lo que cuesta cada una."],
+    "items": [
+     {"t": "Que Lucía le compre su parte", "p": "Es lo más sencillo si ella tiene dinero o hipoteca. Si al final Lucía se queda con todo el piso, la operación es una extinción de condominio. En Andalucía paga AJD del 1,2 % sobre lo que adquiere.", "url": "/impuestos-del-proindiviso/extincion-de-condominio-andalucia/", "cta": "Extinción de condominio en Andalucía →"},
+     {"t": "Vender el piso entero", "p": "Es la forma de cobrar el 100 % del valor, pero necesita la firma de los cuatro. Con Lucía en contra, en este ejemplo no es posible."},
+     {"t": "Pedir la división de la cosa común", "p": "El artículo 400 del Código Civil permite pedir al juez que acabe el proindiviso. Un piso no se puede partir, así que acabaría en subasta en los juzgados de Granada. Supone años de pleito y abogados de por medio.", "url": "/division-de-cosa-comun/", "cta": "Cómo funciona la división →"},
+     {"t": "Vender solo su 25 %", "p": "Cobra menos que si se vendiera todo, pero cobra ya, sin juicio y sin depender de sus hermanos. Es la salida que eligió Antonio en el ejemplo.", "url": "/vender-proindiviso/andalucia/granada/", "cta": "Vender proindiviso en Granada →"}
+    ]},
+   {"overline": "Impuestos al vender", "h2": "Qué paga Antonio por vender su parte del piso heredado en Granada",
+    "intro": [
+     "Al vender su cuota del piso heredado en Granada, Antonio declara el resultado en la renta. Se resta al precio de venta el valor con el que la cuota entró en la herencia y los gastos. Si vende por menos de lo declarado al heredar, no hay ganancia ni IRPF por la venta.",
+     "La plusvalía municipal por vender depende de si el suelo ha ganado valor desde que heredó. Si vende pocos meses después de heredar, lo normal es que no haya incremento y no pague nada. El ITP del 7 % de la compra lo paga el comprador.",
+     "Para tu caso concreto, puedes estimarlo con la <a href=\"/calculadora-impuestos-vender-tu-parte/\">calculadora de impuestos al vender tu parte</a>. Son cifras orientativas: cada herencia tiene sus matices."
+    ]},
+   {"overline": "El mercado en Granada", "h2": "Por qué en Granada se acumulan los pisos heredados en proindiviso",
+    "intro": [
+     "Granada capital mezcla cármenes del Albaicín y del Realejo con bloques de los años sesenta y setenta. Son los pisos del Zaidín, la Chana o Cartuja. Muchos de esos pisos los compraron matrimonios que hoy tienen hijos repartidos por media España. Cuando faltan los padres, el piso heredado en Granada queda entre hermanos que viven fuera y alguno que sigue en la ciudad.",
+     "La demanda de estudiantes y de alquiler mantiene el precio alto. Sin embargo, eso no desbloquea las herencias. El problema casi nunca es el valor del piso, sino que los herederos no se ponen de acuerdo. Por eso vender una cuota suelta es cada vez más habitual, en la ciudad y de Armilla a Maracena."
+    ]},
+   {"type": "callout", "items": {"t": "¿Estás en una situación como la de Antonio?", "p": "Cuéntanos dónde está tu piso heredado en Granada y qué porcentaje tienes. Revisamos la documentación y te damos una oferta por escrito. Si aceptas, firmamos en notaría y cobras en el acto.", "cta": "Pedir precio por mi parte"}}
+  ],
+  "faqs": [
+   ["¿Puedo vender mi parte de un piso heredado en Granada si mis hermanos no quieren?", "Sí. Cada heredero puede vender su cuota sin la firma de los demás. Ellos solo tienen preferencia para quedársela al mismo precio durante un plazo corto, por el derecho de retracto."],
+   ["¿Cuánto pagan por un 25 % de un piso heredado en Granada?", "Entre el 40 % y el 70 % del valor proporcional de esa parte. En un piso de 214.000 €, el 25 % vale 53.460 € y la oferta se movería entre unos 21.400 € y 37.400 €, más abajo si un hermano vive en el piso."],
+   ["¿Qué impuestos pago al heredar un piso en Granada?", "En Andalucía, hijos, cónyuge y padres casi nunca pagan sucesiones, por la reducción de 1.000.000 € y la bonificación del 99 %. Sí tienes que pagar la plusvalía municipal al Ayuntamiento de Granada en los seis meses siguientes al fallecimiento, prorrogables hasta un año."],
+   ["¿Mi hermana puede seguir viviendo en el piso si vendo mi parte?", "Sí. La venta de tu cuota no la obliga a salir. El nuevo dueño de tu parte entra en el proindiviso y negociará con ella una compra, un alquiler o una compensación por el uso."],
+   ["¿Puedo vender mi parte si la herencia no está aceptada?", "Sí. Lo que vendes entonces son tus derechos hereditarios, en escritura ante notario. Tus hermanos tienen un mes para quedárselos al mismo precio, por el retracto de coherederos."],
+   ["¿El caso de Antonio es real?", "No, es un ejemplo. Los nombres son inventados, pero los precios son los de Granada en 2026 y las normas, las que se aplican en Andalucía. Sirve para que veas qué puedes esperar en tu caso."]
+  ],
+  "faq_title": "Preguntas sobre vender tu parte de un piso heredado en Granada",
+  "related": [["Vender proindiviso en Granada", "/vender-proindiviso/andalucia/granada/"], ["Extinción de condominio en Andalucía", "/impuestos-del-proindiviso/extincion-de-condominio-andalucia/"], ["Impuesto de sucesiones en Andalucía", "/impuestos-del-proindiviso/impuesto-de-sucesiones-andalucia/"], ["Vender tu parte de una casa heredada", "/vender-parte-casa-heredada/"], ["Cuánto vale tu parte", "/cuanto-vale-mi-parte-de-un-piso/"]],
+  "cta_title": "Piso heredado en Granada: pide precio por tu parte",
+  "cta_text": "Cuéntanos qué inmueble es, qué porcentaje tienes y quién vive en él. Revisamos la documentación y te damos una oferta por escrito, sin compromiso. Si aceptas, firmamos en notaría y cobras en el acto.",
+  "yoast_title": "Piso heredado en Granada: así se vende tu parte (ejemplo)",
+  "meta_desc": "Piso heredado en Granada: cuánto vale tu parte con precios de 2026, impuestos en Andalucía y cómo venderla aunque tus hermanos no quieran vender.",
+  "focus_kw": "piso heredado en granada",
+  "title_corto": "Piso heredado en Granada",
+  "imagen_prompt": "Fotografía realista de un bloque de viviendas de los años setenta en un barrio residencial de Granada, balcones con persianas, naranjos en la acera, Sierra Nevada nevada al fondo, luz cálida de tarde, sin personas, sin texto, sin carteles, encuadre horizontal 16:9",
+  "imagen_alt": "Piso heredado en Granada en un bloque de viviendas del Zaidín"
+ }
+]
